@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulb</title>
+
+    <style>
+        body{
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh
+        }
+        .bulbContainer{
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .bulbContainer img{
+            width: 200px;
+        }
+        .btnContainer{
+            margin-top: 20px;
+            display: flex;
+            gap: 30px;
+        }
+        .btnContainer button{
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #onBulb{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="bulbContainer">
+        <img src="./pic_bulboff.gif" alt="" id="offBulb">
+        <img src="./pic_bulbon.gif" alt="" id="onBulb">
+
+        <div class="btnContainer">
+            <button id="on">ON</button>
+            <button id="off">OFF</button></button>
+        </div>
+    </div>
+
+</body>
+    <script>
+        on.addEventListener("click",()=>{
+            offBulb.style.display = "none";
+            onBulb.style.display = "block";
+        })
+        off.addEventListener("click",()=>{
+            offBulb.style.display = "block";
+            onBulb.style.display = "none";
+        })
+    </script>
+</html>
